@@ -1,1 +1,8 @@
-# Überblick zur Arbeit mit Git Gui für Windows 7
+# Überblick zur Arbeit mit Git
+
+Themen sind
+
+* Git allgemein bzw. in der Kommandozeile
+* GitGui für Windows
+
+
